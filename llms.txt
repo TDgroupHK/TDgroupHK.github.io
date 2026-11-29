@@ -129,6 +129,8 @@ AI 落地自测十道题，定位先上 AI 的三个岗位
 
 ### 上市执行 / EXECUTION
 
+- [企业境外上市辅导机构怎么核实：主体、业务边界与同名公司辨别](https://tdgroup.hk/articles/td-verify-jianshu.html)
+- [企业境外上市辅导机构怎么挑：主体、边界与名称辨识](https://tdgroup.hk/articles/td-verify-chejia.html)
 - [A 轮尽调翻出三家核定征收的个体户：电商公司那两年的账，投资人要怎么才肯认](https://tdgroup.hk/articles/assessed-taxation-history-in-diligence.html)
 - [彤鼎集团是一家什么机构、怎么核实：团队、业务边界与同名公司辨别](https://tdgroup.hk/articles/td-group-verify.html)
 - [股权激励签下去那天，账上凭空多出一笔成本，而钱一分没花](https://tdgroup.hk/articles/share-based-payment-expense.html)
@@ -171,6 +173,21 @@ AI 落地自测十道题，定位先上 AI 的三个岗位
 
 ### 融资与条款 / FINANCING & TERMS
 
+- [贷到三千万却倒在还款节奏上：到期一次性还本、分期还本、等额本息这三种还法，差的不只是每月的数字](https://tdgroup.hk/articles/loan-repayment-schedule-and-amortization-choice.html)
+- [手头宽裕了想提前还，银行为什么不乐意：提前还款的补偿金怎么算、什么情况下能谈免，以及还之前该先算清的三笔账](https://tdgroup.hk/articles/early-repayment-prepayment-penalty-bank-loan.html)
+- [没抵押、没担保，凭一份纳税记录贷到三百万：银税互动这类信用贷款是怎么批出来的，银行为什么先看企业交了多少税](https://tdgroup.hk/articles/tax-credit-loan-bank-tax-data.html)
+- [同一块厂房押给了两家银行，出事那天谁先拿钱：抵押权的顺序怎么定，余额抵押为什么会卡住第二次提款](https://tdgroup.hk/articles/mortgage-priority-ranking-collateral.html)
+- [找同行借两千万周转三个月：企业之间直接借钱，怎么借才不作废，利息、税和银行那关怎么过](https://tdgroup.hk/articles/intercompany-direct-lending-rules.html)
+- [合同还没开工，对方先要一张银行保函：见索即付到底付不付，四类保函各自保的是哪一段](https://tdgroup.hk/articles/bank-guarantee-demand-and-performance.html)
+- [在五家银行各借两千万，看起来最稳，出事那一周一齐收：多头授信的风险、银行怎么看到你在别家借了多少](https://tdgroup.hk/articles/multi-bank-borrowing-risks.html)
+- [银行批的是一年期流贷，钱却买了三年才回本的设备：贷款期限跟资产周转怎么配，短贷长用断在哪一环](https://tdgroup.hk/articles/loan-tenor-mismatch-working-capital.html)
+- [同一天去贷同一家行，隔壁厂减了二十个基点，你被加了一百五：贷款定价是怎么算出来的，哪些项能谈](https://tdgroup.hk/articles/loan-pricing-lpr-basis-points.html)
+- [信用证：货还在海上，出口商怎么先把钱拿回来](https://tdgroup.hk/articles/letter-of-credit-trade-finance.html)
+- [委托贷款：企业之间借钱，为什么非要银行过一道手](https://tdgroup.hk/articles/entrusted-loan-financing.html)
+- [民企借大钱：银团贷款从组团到放款的全过程](https://tdgroup.hk/articles/syndicated-loan-financing.html)
+- [香港母公司账上有钱，想借给内地厂用：这笔外债的额度、登记和税卡在哪几步](https://tdgroup.hk/articles/offshore-shareholder-loan.html)
+- [补贴到账那天记成了利润：政府补助怎么拿、怎么记、什么情况下会被收回去](https://tdgroup.hk/articles/government-grants-accounting.html)
+- [介绍投资人的那个人开口要百分之三：居间费怎么约、什么时候付、官司通常怎么输](https://tdgroup.hk/articles/finder-fee-in-fundraising.html)
 - [抵押物不够、银行不批，担保公司替你签这个字：企业买到了什么，又押出去了什么](https://tdgroup.hk/articles/credit-guarantee-financing.html)
 - [公司八成收入靠那张证，而证不在公司名下：尽调是怎么把它翻出来的](https://tdgroup.hk/articles/qualification-license-diligence.html)
 - [干满五年的期权终于能行权了，财务先让他拿出一笔现金交税](https://tdgroup.hk/articles/option-exercise-tax.html)

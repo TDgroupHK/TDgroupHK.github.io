@@ -1,0 +1,281 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>同一天去贷同一家行，隔壁厂减了二十个基点，你被加了一百五：贷款定价是怎么算出来的，哪些项能谈 | TD GROUP 彤鼎知识文库</title>
+<meta name="description" content="两家规模相近的制造企业，同一个月向同一家银行申请贷款。一家拿到了LPR减二十个基点，另一家是LPR加一百五十个基点，中间差了一百七十个基点——一千万的贷款，一年利息差十七万。两家企业的经营数据并不悬殊，差的是担保方式、期限、账户流水与银行内部那套定价模型的输入项。本文顺着这个差距讲清加点是怎么一层层加上去的，哪些输入项是企业可以提前半年准备的。">
+<link rel="canonical" href="https://tdgroup.hk/articles/loan-pricing-lpr-basis-points.html">
+<meta name="theme-color" content="#0a0908">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="TD GROUP 彤鼎知识文库" href="https://tdgroup.hk/feed.xml">
+<meta property="og:site_name" content="TD GROUP 彤鼎">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="同一天去贷同一家行，隔壁厂减了二十个基点，你被加了一百五：贷款定价是怎么算出来的，哪些项能谈 | TD GROUP 彤鼎知识文库">
+<meta property="og:description" content="两家规模相近的制造企业，同一个月向同一家银行申请贷款。一家拿到了LPR减二十个基点，另一家是LPR加一百五十个基点，中间差了一百七十个基点——一千万的贷款，一年利息差十七万。两家企业的经营数据并不悬殊，差的是担保方式、期限、账户流水与银行内部那套定价模型的输入项。本文顺着这个差距讲清加点是怎么一层层加上去的，哪些输入项是企业可以提前半年准备的。">
+<meta property="og:url" content="https://tdgroup.hk/articles/loan-pricing-lpr-basis-points.html">
+<meta property="og:image" content="https://tdgroup.hk/img/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="同一天去贷同一家行，隔壁厂减了二十个基点，你被加了一百五：贷款定价是怎么算出来的，哪些项能谈 | TD GROUP 彤鼎知识文库">
+<meta name="twitter:image" content="https://tdgroup.hk/img/og-card.jpg">
+<style>
+:root{--gold:#c9a962;--gold-hi:#e8cf96;--gold-dim:#9a7f45;--night:#0a0908;--ink:#12100d;--line:rgba(201,169,98,.28);--body:#d9d0bb;--mute:#8f real;}
+:root{--mute:#8f8468;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;background:var(--night);color:var(--body);line-height:1.9;-webkit-font-smoothing:antialiased;}
+a{color:inherit;text-decoration:none;}
+.serif{font-family:Georgia,"Times New Roman",serif;}
+.songti{font-family:"Songti SC","Noto Serif SC","SimSun",serif;}
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px;}
+::selection{background:var(--gold);color:#0a0908;}
+
+/* ---------- reveal on scroll ---------- */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease;}
+.rv.on{opacity:1;transform:none;}
+
+/* ---------- nav ---------- */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(10,9,8,.6);border-bottom:1px solid transparent;backdrop-filter:blur(14px);transition:background .3s,border-color .3s;}
+nav.scrolled{background:rgba(10,9,8,.95);border-bottom-color:var(--line);}
+.nav-in{max-width:1120px;margin:0 auto;padding:20px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:14px;}
+.logo .mark-img{height:58px;width:auto;display:block;}
+.logo .nm{color:#fff;font-weight:700;letter-spacing:3px;font-size:17px;font-family:Georgia,"Times New Roman",serif;}
+.logo .nm small{display:block;color:var(--gold);font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;font-weight:400;font-size:11px;letter-spacing:9px;margin-top:3px;}
+.menu{display:flex;gap:30px;font-size:14.5px;color:#c6bda6;letter-spacing:1px;}
+.menu a{position:relative;padding:4px 0;}
+.menu a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--gold);transition:width .3s;}
+.menu a:hover{color:var(--gold-hi);}
+.menu a:hover::after{width:100%;}
+
+/* ---------- hero ---------- */
+.hero{min-height:92vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:150px 0 90px;
+background:radial-gradient(ellipse at 12% 18%,rgba(201,169,98,.12) 0,transparent 42%),radial-gradient(ellipse at 88% 82%,rgba(201,169,98,.08) 0,transparent 48%),var(--night);}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(to right,rgba(201,169,98,.035) 1px,transparent 1px),linear-gradient(to bottom,rgba(201,169,98,.035) 1px,transparent 1px);background-size:140px 140px;pointer-events:none;}
+.hero-frame{position:absolute;inset:26px;border:1px solid rgba(201,169,98,.16);pointer-events:none;}
+.eyebrow{display:flex;align-items:center;gap:16px;color:var(--gold);font-family:Georgia,serif;font-style:italic;letter-spacing:7px;font-size:13.5px;margin-bottom:34px;}
+.eyebrow::before{content:"";width:52px;height:1px;background:var(--gold);}
+.hero h1{font-family:"Songti SC","Noto Serif SC","SimSun",serif;font-size:52px;line-height:1.42;color:#fff;font-weight:900;max-width:930px;letter-spacing:1px;}
+.hero h1 em{color:var(--gold-hi);font-style:normal;}
+.hero .en{margin-top:26px;color:#a89b7d;font-size:16.5px;line-height:1.85;max-width:800px;font-family:Georgia,serif;}
+.hero-cta{margin-top:44px;display:flex;gap:18px;flex-wrap:wrap;}
+.btn{display:inline-block;padding:16px 42px;font-size:15px;letter-spacing:3px;font-weight:700;transition:all .3s;}
+.btn-solid{background:var(--gold);color:#0d0b07;}
+.btn-solid:hover{background:var(--gold-hi);transform:translateY(-2px);}
+.btn-ghost{border:1px solid var(--gold);color:var(--gold);}
+.btn-ghost:hover{background:rgba(201,169,98,.1);transform:translateY(-2px);}
+.facts{display:flex;margin-top:72px;border:1px solid var(--line);flex-wrap:wrap;background:rgba(18,16,13,.5);}
+.fact{flex:1;min-width:210px;padding:30px 32px;border-right:1px solid var(--line);position:relative;}
+.fact:last-child{border-right:0;}
+.fact b{display:block;color:var(--gold-hi);font-size:34px;font-family:Georgia,serif;margin-bottom:8px;font-weight:400;}
+.fact span{font-size:14px;color:#cfc4a8;}
+.fact small{display:block;color:var(--mute);font-size:11.5px;font-family:Georgia,serif;font-style:italic;margin-top:4px;letter-spacing:.5px;}
+
+/* ---------- sections ---------- */
+section{padding:100px 0;position:relative;}
+.sec-ink{background:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{display:flex;align-items:baseline;gap:26px;margin-bottom:56px;flex-wrap:wrap;}
+.sec-no{font-family:Georgia,serif;font-style:italic;color:rgba(201,169,98,.42);font-size:64px;line-height:1;}
+h2.sec{font-family:"Songti SC","Noto Serif SC","SimSun",serif;font-size:34px;color:#fff;letter-spacing:2px;}
+.sec-en{color:var(--gold);font-family:Georgia,serif;font-style:italic;font-size:13px;letter-spacing:4px;margin-top:6px;}
+
+/* services */
+.grid8{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+.biz{background:var(--ink);padding:36px 28px;position:relative;transition:background .35s;}
+.biz::before{content:"";position:absolute;top:0;left:0;width:0;height:2px;background:var(--gold);transition:width .4s;}
+.biz:hover{background:#181510;}
+.biz:hover::before{width:100%;}
+.biz i{display:block;font-style:normal;color:rgba(201,169,98,.5);font-family:Georgia,serif;font-size:13px;letter-spacing:2px;margin-bottom:16px;}
+.biz b{color:#fff;font-size:19px;display:block;margin-bottom:6px;letter-spacing:1px;}
+.biz span{color:var(--mute);font-size:12px;font-family:Georgia,serif;font-style:italic;letter-spacing:.5px;}
+.biz p{color:#a99d80;font-size:13.5px;margin-top:14px;line-height:1.8;}
+
+/* methodology timeline */
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;counter-reset:step;}
+.tl-item{border-top:1px solid var(--line);padding-top:28px;position:relative;}
+.tl-item::before{counter-increment:step;content:"0" counter(step);position:absolute;top:-17px;left:0;background:var(--night);padding-right:16px;font-family:Georgia,serif;font-style:italic;color:var(--gold);font-size:24px;}
+.sec-ink .tl-item::before{background:var(--ink);}
+.tl-item b{color:#fff;font-size:18px;display:block;margin-bottom:4px;}
+.tl-item i{display:block;font-style:italic;font-family:Georgia,serif;color:var(--mute);font-size:12px;margin-bottom:12px;letter-spacing:.5px;}
+.tl-item p{color:#a99d80;font-size:14px;line-height:1.8;}
+.tl-item .dur{display:inline-block;margin-top:14px;color:var(--gold);font-size:12.5px;border:1px solid var(--line);padding:4px 12px;letter-spacing:1px;}
+
+/* article cards */
+.alist{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;}
+.acard{border:1px solid var(--line);background:rgba(255,255,255,.012);transition:transform .35s,border-color .35s,box-shadow .35s;overflow:hidden;display:flex;flex-direction:column;}
+.acard:hover{border-color:var(--gold);transform:translateY(-6px);box-shadow:0 18px 44px rgba(0,0,0,.5);}
+.acard .thumb{width:100%;height:170px;object-fit:cover;object-position:center 22%;display:block;filter:saturate(.92);transition:filter .35s;}
+.acard:hover .thumb{filter:saturate(1.05);}
+.acbody{padding:24px 26px 28px;flex:1;display:flex;flex-direction:column;}
+.acard .cat{color:var(--gold);font-size:11.5px;letter-spacing:3px;margin-bottom:12px;font-family:Georgia,serif;font-style:italic;}
+.acard h3{color:#fff;font-size:19px;font-weight:700;line-height:1.55;letter-spacing:.5px;}
+.acard p{color:var(--mute);font-size:13.5px;margin-top:10px;flex:1;}
+.acard .more{color:var(--gold);font-size:13px;margin-top:18px;letter-spacing:1px;}
+
+/* faq */
+.faq{max-width:860px;}
+.faq details{border-bottom:1px solid var(--line);}
+.faq summary{cursor:pointer;list-style:none;padding:26px 44px 26px 0;color:#fff;font-size:18px;font-weight:700;position:relative;letter-spacing:.5px;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:26px;font-weight:300;transition:transform .3s;}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg);}
+.faq .ans{padding:0 0 28px;color:#b3a88b;font-size:15.5px;line-height:1.95;max-width:800px;}
+
+/* club */
+.club-vals{display:grid;grid-template-columns:1fr 1fr;gap:30px;}
+.cv{border-left:2px solid var(--gold);padding:8px 0 8px 26px;}
+.cv b{color:#fff;font-size:19px;display:block;margin-bottom:8px;letter-spacing:.5px;}
+.cv p{color:#a99d80;font-size:14.5px;}
+.note{margin-top:44px;border:1px solid var(--line);background:rgba(201,169,98,.05);padding:24px 30px;color:#c4b791;font-size:14px;line-height:1.95;}
+.gallery{display:flex;gap:18px;flex-wrap:wrap;margin-top:40px;}
+.gallery img{width:152px;height:203px;object-fit:cover;border:1px solid var(--line);transition:transform .35s,border-color .35s;}
+.gallery img:hover{transform:translateY(-6px);border-color:var(--gold);}
+
+/* library */
+.searchbar{margin-bottom:50px;max-width:520px;position:relative;}
+.searchbar input{width:100%;background:rgba(255,255,255,.03);border:1px solid var(--line);color:#fff;font-size:15.5px;padding:16px 22px;letter-spacing:1px;outline:none;transition:border-color .3s;}
+.searchbar input:focus{border-color:var(--gold);}
+.searchbar input::placeholder{color:var(--mute);}
+.lib-cat{margin-bottom:52px;}
+.lib-cat h2{font-family:"Songti SC","Noto Serif SC","SimSun",serif;font-size:24px;color:#fff;letter-spacing:1px;}
+.lib-cat .cen{color:var(--gold);font-family:Georgia,serif;font-style:italic;font-size:12px;letter-spacing:3px;margin:6px 0 20px;}
+.lib-cat ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:11px 34px;font-size:15px;}
+.lib-cat li{padding-left:18px;position:relative;color:#a99d80;}
+.lib-cat li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:6px;background:var(--line);transform:rotate(45deg);}
+.lib-cat li.has a{color:var(--gold);}
+.lib-cat li.has::before{background:var(--gold);}
+.lib-cat li.has a:hover{color:var(--gold-hi);}
+
+/* footer */
+footer{background:#070604;border-top:1px solid var(--line);padding:64px 0 48px;color:var(--mute);font-size:14px;}
+.f-grid{display:flex;justify-content:space-between;gap:34px;flex-wrap:wrap;align-items:flex-start;}
+.f-brand{color:#d4c5a0;letter-spacing:5px;font-size:16px;}
+.f-brand small{display:block;font-family:Georgia,serif;font-style:italic;color:var(--gold);letter-spacing:3px;font-size:11.5px;margin-top:10px;}
+.f-mail a{color:var(--gold);border-bottom:1px solid transparent;transition:border-color .3s;}
+.f-mail a:hover{border-bottom-color:var(--gold);}
+.f-legal{margin-top:38px;padding-top:24px;border-top:1px solid rgba(201,169,98,.12);font-size:11.5px;color:#6b6350;line-height:2;}
+
+/* article paper pages */
+body.paper{background:#f6f2e9;color:#26221a;}
+.art-head{background:var(--night);padding:150px 0 66px;position:relative;overflow:hidden;}
+.art-head::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 80% 20%,rgba(201,169,98,.1) 0,transparent 50%);}
+.art-head .cat{color:var(--gold);letter-spacing:4px;font-size:12.5px;margin-bottom:20px;font-family:Georgia,serif;font-style:italic;}
+.art-head h1{font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;font-weight:600;letter-spacing:3px;font-size:36px;color:#fff;line-height:1.5;max-width:880px;letter-spacing:1px;}
+.art-head .sub{color:#b3a88b;margin-top:14px;font-size:17px;}
+.art-head .en{color:#877c60;font-family:Georgia,serif;font-style:italic;font-size:14px;margin-top:22px;max-width:820px;line-height:1.85;}
+.progress{position:fixed;top:0;left:0;height:2.5px;background:var(--gold);width:0;z-index:200;}
+article{max-width:840px;margin:0 auto;padding:60px 32px 84px;font-size:17px;}
+article h2{font-family:"Songti SC","Noto Serif SC","SimSun",serif;font-size:26px;margin:50px 0 18px;color:#141210;padding-left:16px;border-left:4px solid var(--gold);letter-spacing:.5px;}
+article h3{font-family:"Songti SC","Noto Serif SC","SimSun",serif;font-size:19.5px;margin:32px 0 10px;color:#241f18;letter-spacing:.3px;font-weight:700;}
+article p{margin:15px 0;text-align:justify;color:#39332a;}
+article strong{color:#141210;}
+.answer{border:2px solid var(--gold-dim);background:#fbf6e8;padding:26px 30px;margin:34px 0;font-weight:700;line-height:1.95;color:#2b2312;box-shadow:0 8px 26px rgba(154,127,69,.12);}
+.art-foot{max-width:840px;margin:0 auto;padding:0 32px 76px;}
+.brandbox{border-top:2px solid var(--gold);padding-top:32px;font-size:15px;color:#4a4438;}
+.brandbox h3{font-size:19px;color:#141210;margin-bottom:14px;font-family:"Songti SC","Noto Serif SC","SimSun",serif;}
+.brandbox p{margin:11px 0;text-align:justify;}
+.disc{color:#8a8168;font-size:12px;margin-top:20px;line-height:1.9;}
+body.paper nav{background:rgba(10,9,8,.96);}
+
+@media(max-width:960px){.grid8{grid-template-columns:1fr 1fr;}.alist{grid-template-columns:1fr;}.tl{grid-template-columns:1fr 1fr;}.club-vals{grid-template-columns:1fr;}.hero h1{font-size:34px;}.menu{gap:16px;font-size:13px;}.lib-cat ul{grid-template-columns:1fr;}.sec-no{font-size:44px;}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"同一天去贷同一家行，隔壁厂减了二十个基点，你被加了一百五：贷款定价是怎么算出来的，哪些项能谈","inLanguage":"zh-CN","abstract":"Two manufacturers of similar size applied to the same bank in the same month. One was priced at the loan prime rate minus twenty basis points. The other came out at the loan prime rate plus one hundred and fifty. On a ten million yuan facility the gap is one hundred and seventy thousand yuan a year. Operating performance did not explain the difference. Collateral type, tenor, account turnover and the inputs to the bank internal pricing model did. This piece explains what the loan prime rate is, what sits inside the markup, where the internal floor comes from, how security and tenor move the price, how to choose between floating and fixed, which items can be negotiated, and three calculations worth doing before the meeting.","author":{"@type":"Organization","name":"TD GROUP 彤鼎"},"publisher":{"@type":"Organization","name":"TD GROUP 彤鼎","url":"https://tdgroup.hk","logo":{"@type":"ImageObject","url":"https://tdgroup.hk/img/td-crest-gold.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://tdgroup.hk/articles/loan-pricing-lpr-basis-points.html"},"datePublished":"2026-11-29","dateModified":"2026-11-29","description":"两家规模相近的制造企业，同一个月向同一家银行申请贷款。一家拿到了LPR减二十个基点，另一家是LPR加一百五十个基点，中间差了一百七十个基点——一千万的贷款，一年利息差十七万。两家企业的经营数据并不悬殊，差的是担保方式、期限、账户流水与银行内部那套定价模型的输入项。本文顺着这个差距讲清加点是怎么一层层加上去的，哪些输入项是企业可以提前半年准备的。"}</script><!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QYZJ4ZZT57"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QYZJ4ZZT57');</script>
+<!-- Baidu Tongji -->
+<script>var _hmt=_hmt||[];(function(){var hm=document.createElement("script");hm.src="https://hm.baidu.com/hm.js?e3a889dea1f5f91507c6f71b57b6902a";var s=document.getElementsByTagName("script")[0];s.parentNode.insertBefore(hm,s);})();</script>
+<script defer src="../js/assistant.js"></script>
+<link rel="stylesheet" href="../css/nav.css">
+</head>
+<body class="paper"><nav><div class="nav-in">
+<a class="logo" href="/"><img class="mark-img" src="../img/td-crest-gold.png" alt="TD GROUP 彤鼎"><span class="nm">TD GROUP<small>彤鼎</small></span></a>
+<input type="checkbox" id="navtg" class="navtg" aria-hidden="true"><label for="navtg" class="navbtn" aria-label="菜单"><span></span><span></span><span></span></label>
+<div class="menu"><a href="/">首页</a><a href="/about.html">关于</a><div class="mdd"><a href="/#services">服务<span class="ar">▾</span></a><div class="mdd-p"><div><span class="mdd-h">融资与上市</span><a href="/financing-program.html">融资路线图</a><a href="/startup-program.html">初创融资服务</a><a href="/pre-ipo-program.html">上市预备期</a><a href="/asset-platform.html">海外资产上市</a><span class="mdd-h">工具</span><a href="/hk-ipo-checkup.html">上市可行性自测</a><a href="/listing-standards-check.html">上市门槛速查</a></div></div></div><a href="/club.html">俱乐部</a><a href="/legacy.html">传承</a><a href="/library.html">文库</a><a href="/faq.html">问答</a><a href="mailto:liaoqijie@tdgroup.hk">联系</a></div>
+</div></nav>
+<div class="progress"></div>
+<div class="art-head"><div class="wrap">
+<div class="cat">融资条款 FINANCING</div><h1>同一天去贷同一家行，隔壁厂减了二十个基点，你被加了一百五：贷款定价是怎么算出来的，哪些项能谈</h1>
+<div class="sub">贷款利率不是一个报出来的数字，是基准加一串加点算出来的结果，而加点的每一项都对应一件企业能改变的事。本文拆七件事：LPR 是什么、加点里到底装了哪些东西、银行内部那条定价底线是怎么来的、担保方式与期限各加多少、浮动与固定怎么选、哪些项能谈哪些不能，以及去谈之前该先算清楚的三笔账。</div><div class="en">Two manufacturers of similar size applied to the same bank in the same month. One was priced at the loan prime rate minus twenty basis points. The other came out at the loan prime rate plus one hundred and fifty. On a ten million yuan facility the gap is one hundred and seventy thousand yuan a year. Operating performance did not explain the difference. Collateral type, tenor, account turnover and the inputs to the bank internal pricing model did. This piece explains what the loan prime rate is, what sits inside the markup, where the internal floor comes from, how security and tenor move the price, how to choose between floating and fixed, which items can be negotiated, and three calculations worth doing before the meeting.</div>
+<div class="pubmeta" style="margin-top:18px;padding-top:14px;border-top:1px solid rgba(201,169,98,.18);font-size:12.5px;color:#8f8468;letter-spacing:.4px;">发布于 <time datetime="2026-07-19">2026年7月19日</time>　·　更新于 <time datetime="2026-07-20">2026年7月20日</time>　·　作者 <a href="../founder.html" rel="author" style="color:var(--gold-dim);">TD GROUP 彤鼎团队</a></div></div></div>
+<article>
+<div class="answer">贷款市场报价利率（LPR），是指由具有代表性的报价行报价、由全国银行间同业拆借中心计算并发布的贷款市场参考利率，每月公布一次，具体水平以该中心当期公布值为准。基点，是指万分之一，一个基点等于百分之零点零一，一百个基点等于一个百分点。贷款定价，是指银行在LPR基础上按借款人风险与业务条件加减基点确定执行利率的过程，加点的构成通常包括资金成本、运营成本、风险溢价、期限溢价与客户的综合贡献度折让等项，各行的内部口径不同。以上均为定价机制的通用结构说明，不构成任何报价，具体利率一律以各家银行审批结果与借款合同约定为准。---</div>
+<h2>其一、同一家行同一个月，一百七十个基点的差距</h2>
+<figure style="margin:30px 0;"><img src="../img/cards/loan-pricing-lpr-basis-points-1.jpg" alt="其一、同一家行同一个月，一百七十个基点的差距" loading="lazy" style="width:100%;height:auto;display:block;border-radius:3px;"></figure>
+<p><strong>结论先行：贷款利率的差距不在基准上，而在基准之上那一串加点，而加点的每一项都能追到企业自己做过的或者没做过的某件事。</strong></p>
+<p>假设两家做五金加工的制造企业，年营收都在一亿五千万上下，同一个月向同一家城商行申请一千万的贷款。头一家拿到的是LPR减二十个基点的价格。第二家拿到的是LPR加一百五十个基点。中间差了一百七十个基点。</p>
+<p>换算成钱：一千万的贷款，一百七十个基点就是一年十七万的利息差。两家企业做同样的产品、卖差不多的价钱、赚差不多的毛利，其中一家每年要为同一笔钱多付十七万。这个差距不会写在合同头一页，它只是执行利率那一行里的一个数字。</p>
+<p>更有意思的是，两家企业拿到的不是同一个「行情」。同一家银行同一个月，基准是一样的，不一样的是加点的那一串。把这串拆开，企业才知道自己该从哪一格下手——而大多数企业主拿到报价后只问一句「能不能再低一点」，问的是结果，不是输入项。</p>
+<h2>其二、LPR 是什么，加点又是怎么加上去的</h2>
+<figure style="margin:30px 0;"><img src="../img/cards/loan-pricing-lpr-basis-points-2.jpg" alt="其二、LPR 是什么，加点又是怎么加上去的" loading="lazy" style="width:100%;height:auto;display:block;border-radius:3px;"></figure>
+<p><strong>结论先行：LPR 是每个月公布一次的贷款市场参考利率，企业的执行利率等于LPR加减若干基点，而这个加减的幅度才是各行真正竞争与真正分歧的地方。</strong></p>
+<p>贷款市场报价利率由具有代表性的报价行报价，由全国银行间同业拆借中心计算并发布，每月公布一次。它替代了过去参照贷款基准利率的做法，成了浮动利率贷款的主要定价基准。企业去谈利率时，双方嘴里说的「加多少」「减多少」，单位就是基点，一个基点等于百分之零点零一。</p>
+<p>执行利率的写法通常是「LPR加（或减）若干基点」。这里的加减幅度，就是银行对这一户、这一笔的判断结果。对同一家银行来说，基准是同一个数，加减幅度可以横跨几百个基点——从优质客户的减点到高风险客户的加点，中间的空间远大于基准本身的波动。</p>
+<p>理解这一点之后，企业该使劲的方向就清楚了。基准不由借款人决定，谁也谈不动它；加点是银行按输入项算出来的，输入项里有相当一部分是借款人可以提前半年准备的。把力气花在基准上，一年也谈不出一个基点。</p>
+<h2>其三、加点里到底装了哪些东西</h2>
+<figure style="margin:30px 0;"><img src="../img/cards/loan-pricing-lpr-basis-points-3.jpg" alt="其三、加点里到底装了哪些东西" loading="lazy" style="width:100%;height:auto;display:block;border-radius:3px;"></figure>
+<p><strong>结论先行：加点通常由资金成本、运营成本、风险溢价、期限溢价与客户综合贡献度折让几项合成，前两项借款人改不动，后三项都能施加影响。</strong></p>
+<p>头一项是资金成本，也就是银行自己拿到这笔钱的成本。这一项对所有客户是一样的，不因企业而异。第二项是运营成本，包含尽调、审批、放款、贷后这些环节分摊下来的费用。这两项合起来构成定价的地基，借款人无论如何都谈不动。</p>
+<p>第三项是风险溢价，也是差别最大的一项。银行按借款人的行业、规模、财务结构、担保方式、征信记录给出一个风险等级，等级对应溢价。同一家企业，押自有厂房与找担保公司，落在这项上的点数可以差出几十个基点。</p>
+<p>第四项是期限溢价。借一年与借三年，银行承担的不确定性不一样，通常期限越长溢价越高。这解释了为什么有些企业为了省利息去借短的，结果把自己推进短贷长用的坑——省的那一截期限溢价，往往补不回续贷失败一次的代价。</p>
+<p>第五项是综合贡献度折让。企业在这家行的结算流水、代发工资、外汇业务、票据业务，都会被折算成一个综合收益的贡献度，贡献高的客户能拿到减点。这一项是最容易被忽略、也最容易通过主动安排去改的一格。</p>
+<h2>其四、银行内部那条底线，是怎么来的</h2>
+<figure style="margin:30px 0;"><img src="../img/cards/loan-pricing-lpr-basis-points-4.jpg" alt="其四、银行内部那条底线，是怎么来的" loading="lazy" style="width:100%;height:auto;display:block;border-radius:3px;"></figure>
+<p><strong>结论先行：银行内部有一条资金转移定价的底线，客户经理报出的价格不能长期低于这条线，所谓「已经是最低了」常常不是推脱，而是真的踩到了内部成本线。</strong></p>
+<p>多数银行内部有一套内部资金转移定价机制，简单说就是银行的各个业务部门从「资金中心」按一个内部价格买入资金。这条线决定了业务部门放一笔贷款的盈亏平衡点：报价高于这条线才有账面收益，低于这条线就是做一单亏一单，考核上过不去。</p>
+<p>这套机制解释了两件企业常觉得不合理的事。头一件，为什么同一个客户经理对自己很热情却压不下价格——他权限内的浮动空间只有几十个基点，再往下要报审批，而审批看的是综合收益测算表，不是交情。第二件，为什么有时候把其他业务搬过来反而能把利率谈下来——综合收益测算表上多出来的那一块，正好抵掉利率上的让利。</p>
+<p>所以谈利率的正确问法不是「最低多少」，而是「要做到这个价格，需要我把什么搬过来」。前者让客户经理只能回答一个数字，后者打开的是一张可以一起填的表。</p>
+<h2>其五、浮动与固定，怎么选</h2>
+<figure style="margin:30px 0;"><img src="../img/cards/loan-pricing-lpr-basis-points-5.jpg" alt="其五、浮动与固定，怎么选" loading="lazy" style="width:100%;height:auto;display:block;border-radius:3px;"></figure>
+<p><strong>结论先行：选浮动还是固定，本质上是在赌未来几年的基准走向，而真正该决定这件事的是企业自己的现金流形态，不是对利率的预判。</strong></p>
+<p>浮动利率的做法是挂钩LPR，按约定的重定价周期调整，常见的重定价日是每年的一月一日或者放款日的对月对日。基准降了，企业的利息跟着降；基准涨了，也跟着涨。固定利率则在合同期内锁死，代价是初始定价通常比同期浮动高一些。</p>
+<p>判断的依据是企业的现金流对利率的敏感度。营收稳定、毛利率高、利息支出占成本比重低的企业，利率涨一百个基点也不伤筋动骨，选浮动更划算——大概率能享受到基准下行的好处。反过来，微利经营、利息支出已经吃掉大半利润的企业，一次大幅上行就可能改变盈亏，锁定成本的价值高于省下那一截初始价差。</p>
+<p>还要看清一条：重定价周期。有的合同写按年重定价，有的写按季。在基准上行阶段，按年重定价比按季晚一点反映到企业的账上；在下行阶段则相反。这条在谈判时很少被注意到，但它决定了基准变化传导到企业的速度。</p>
+<h2>其六、哪些项能谈，哪些谈不动</h2>
+<figure style="margin:30px 0;"><img src="../img/cards/loan-pricing-lpr-basis-points-6.jpg" alt="其六、哪些项能谈，哪些谈不动" loading="lazy" style="width:100%;height:auto;display:block;border-radius:3px;"></figure>
+<p><strong>结论先行：资金成本与运营成本谈不动，风险溢价、期限溢价与贡献度折让都能谈，而能谈的三项里，贡献度折让的见效最快、风险溢价的空间最大。</strong></p>
+<p>风险溢价这一格，能做的是把输入项改掉。补一个更硬的担保方式，风险等级就往下走一档；把关联方往来款清理干净、把报表口径调规范，财务结构那几项指标就好看了；把过去的逾期记录处理好、把征信上的异常标注弄清楚，征信那一项就不再拖后腿。这些都要提前三到六个月动手，不是谈价那天能补的。</p>
+<p>期限溢价这一格，能做的是把期限配准，而不是一味压短。按资产的回本周期去要期限，比为了省息而缩短期限更划算——后者省下的期限溢价，抵不过多出来的一次续贷不确定性。</p>
+<p>贡献度这一格见效最快。把代发工资、主要结算账户、票据与外汇业务集中到一家行，综合收益测算表上的数字当月就能变。有的企业把这件事当成给银行帮忙，其实这是明码标价的交换：用业务换利率，比用交情换利率可靠得多。</p>
+<p>谈不动的两格就别浪费时间。资金成本跟着市场走，运营成本跟着银行内部走，客户经理在这两格上没有权限，反复纠缠只会让谈判停在原地。</p>
+<h2>其七、去谈之前，先把这三笔账算出来</h2>
+<figure style="margin:30px 0;"><img src="../img/cards/loan-pricing-lpr-basis-points-7.jpg" alt="其七、去谈之前，先把这三笔账算出来" loading="lazy" style="width:100%;height:auto;display:block;border-radius:3px;"></figure>
+<p><strong>结论先行：谈利率之前企业要先算清三笔账——利息支出占成本多少、同一笔钱在两家行的报价差多少、把业务搬过去要付出多少，三笔算完才知道该不该为利率去换银行。</strong></p>
+<p>头一笔是敏感度账。把一年的利息支出算出来，除以营业成本，看它占百分之几。占比低于百分之三的企业，为二十个基点去换一家合作多年的银行，未必划算——新行没有历史数据，头一年的定价往往不会比老行低。</p>
+<p>第二笔是横向对比账。同一时期向两家行询价，把报价拆成基准加减点来比，而不是比最终利率。这样能看出差别在风险溢价还是在贡献度折让，也才知道该在哪一格使劲。</p>
+<p>第三笔是迁移成本账。把结算账户、代发、票据业务搬去新行，要重开账户、重连系统、重新磨合，这些都有成本，有时候还有时间成本。把这笔账跟省下来的利息放在一张纸上比一比，答案通常就很清楚了。</p>
+<p>我们在华尔街彤鼎俱乐部里跟企业主讲定价，反复说的就是这一条：利率是一个结果，不是一个可以单独争取的条件。把担保、期限、流水这三样提前半年准备好，价格会自己往下走；等着在谈判桌上要一个更低的数字，通常只能要到客户经理权限内的那几十个基点。</p>
+</article>
+<div class="art-foot"><div class="related" style="border-top:1px solid rgba(154,127,69,.35);padding-top:22px;margin-bottom:34px;"><div style="font-size:13px;letter-spacing:3px;color:#9a7f45;font-family:Georgia,serif;font-style:italic;margin-bottom:12px;">相关阅读 RELATED</div><ul style="list-style:none;padding:0;margin:0;font-size:15.5px;"><li style="margin:7px 0;padding-left:16px;position:relative;"><span style="position:absolute;left:0;top:.6em;width:6px;height:6px;background:#9a7f45;transform:rotate(45deg);"></span><a href="letter-of-credit-trade-finance.html" style="color:#6b5426;font-weight:700;">信用证：货还在海上，出口商怎么先把钱拿回来</a></li><li style="margin:7px 0;padding-left:16px;position:relative;"><span style="position:absolute;left:0;top:.6em;width:6px;height:6px;background:#9a7f45;transform:rotate(45deg);"></span><a href="entrusted-loan-financing.html" style="color:#6b5426;font-weight:700;">委托贷款：企业之间借钱，为什么非要银行过一道手</a></li><li style="margin:7px 0;padding-left:16px;position:relative;"><span style="position:absolute;left:0;top:.6em;width:6px;height:6px;background:#9a7f45;transform:rotate(45deg);"></span><a href="syndicated-loan-financing.html" style="color:#6b5426;font-weight:700;">民企借大钱：银团贷款从组团到放款的全过程</a></li></ul></div><div class="brandbox">
+<h3>关于 TD GROUP 彤鼎与华尔街彤鼎俱乐部</h3>
+<p>彤鼎集团（香港）有限公司，是专注境外上市与跨境资本运作的咨询机构，由董事局主席<a href="../founder.html" style="color:var(--gold-dim);font-weight:700;">廖启捷</a>领衔，已完成9家企业的纳斯达克挂牌辅导。集团旗下华尔街彤鼎俱乐部为企业家提供资本认知、圈层链接、资源对接及面向合格投资者的Pre-IPO项目优先了解机会（充分揭示风险，不构成投资建议或收益承诺）。</p>
+<p>咨询与合作：<a href="mailto:liaoqijie@tdgroup.hk" style="color:var(--gold-dim);font-weight:700;">liaoqijie@tdgroup.hk</a> ｜ <a href="../club.html" style="color:var(--gold-dim);font-weight:700;">了解俱乐部 →</a></p>
+<div class="disc">本文由 TD GROUP 彤鼎团队整理，仅供学习参考，不构成任何法律、税务或投资建议。具体操作请咨询专业人士。<br>This article is for informational purposes only and does not constitute legal, tax or investment advice.</div>
+</div></div>
+<footer><div class="wrap"><div class="f-grid">
+<div class="f-brand">彤 鼎 集 團（香 港）有 限 公 司<small>TD GROUP (HONG KONG) LIMITED · HONG KONG / SHENZHEN / SHANGHAI</small></div>
+<div class="f-mail">联系邮箱 Email：<a href="mailto:liaoqijie@tdgroup.hk">liaoqijie@tdgroup.hk</a></div>
+<div class="f-social" style="width:100%;margin-top:18px;color:#8f8468;font-size:12.5px;letter-spacing:.5px;">微信 esonleo</div>
+</div>
+<div class="f-legal">本网站全部内容仅供学习参考，不构成任何法律、税务或投资建议；涉及投资事项仅面向符合条件的合格投资者，且不构成任何收益承诺。<br>
+All content is for informational purposes only and does not constitute legal, tax or investment advice. Investment-related matters are addressed to qualified investors only, with no promise of returns.<br>
+© TD Group (Hong Kong) Limited</div>
+</div></footer>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var nav=document.querySelector('nav');
+  window.addEventListener('scroll',function(){nav.classList.toggle('scrolled',window.scrollY>40);
+    var pr=document.querySelector('.progress');
+    if(pr){var h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';}
+  });
+  var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');obs.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){obs.observe(el);});
+  var si=document.getElementById('libsearch');
+  if(si){si.addEventListener('input',function(){var q=si.value.trim().toLowerCase();
+    document.querySelectorAll('.lib-cat li').forEach(function(li){li.style.display=li.textContent.toLowerCase().indexOf(q)>-1?'':'none';});
+    document.querySelectorAll('.lib-cat').forEach(function(c){var any=Array.prototype.some.call(c.querySelectorAll('li'),function(li){return li.style.display!=='none';});c.style.display=any?'':'none';});
+  });}
+});
+</script>
+</body></html>
