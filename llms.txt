@@ -173,6 +173,18 @@ AI 落地自测十道题，定位先上 AI 的三个岗位
 
 ### 融资与条款 / FINANCING & TERMS
 
+- [银行给的额度是怎么算出来的：流动资金贷款额度测算，企业主自己也能算一遍](https://tdgroup.hk/articles/working-capital-loan-quota-calculation.html)
+- [建厂买设备要钱，银行为什么只批一半：固定资产贷款和项目贷，银行到底在审什么](https://tdgroup.hk/articles/fixed-asset-project-loan-bank-review.html)
+- [贷款一分钱没逾期，却被银行划成了关注类：五级分类是怎么定出来的，进了关注之后银行会做什么](https://tdgroup.hk/articles/loan-risk-classification-five-tier.html)
+- [贷款一分钱没逾期，银行却宣布提前到期：财务指标承诺是怎么触发的，交叉违约怎么把另一笔贷款也拉爆](https://tdgroup.hk/articles/financial-covenant-cross-default-loan.html)
+- [年营收两个亿、净利两千万，银行为什么只批八百万：授信审批在审哪几样东西，哪些能提前半年准备](https://tdgroup.hk/articles/bank-credit-approval-what-banks-check.html)
+- [订单已经签下来了，钱却要等九十天：订单融资与预付款融资怎么用，成本怎么算，货押在仓库里那套又是怎么回事](https://tdgroup.hk/articles/purchase-order-and-advance-payment-financing.html)
+- [同样一家厂，押厂房能贷一千万，押设备只贷四百万：抵押物与抵押率是怎么定出来的，能不能谈高一点](https://tdgroup.hk/articles/collateral-types-and-loan-to-value.html)
+- [想上新产线却拿不出设备款：融资租赁把一台机器拆成三年月供，这笔账跟贷款差在哪](https://tdgroup.hk/articles/finance-lease-equipment-acquisition.html)
+- [大客户付来一张半年后才兑现的票：商业承兑汇票怎么用，贴现要付多少，对方不兑付怎么办](https://tdgroup.hk/articles/commercial-acceptance-bill.html)
+- [贷款到期那天钱还没回笼：无还本续贷能接上什么，接不上时过桥资金有多贵](https://tdgroup.hk/articles/loan-rollover-bridge-funds.html)
+- [银行批了五千万授信，企业只提得出两千万：额度、敞口与提款条件差在哪](https://tdgroup.hk/articles/credit-facility-quota-vs-drawdown.html)
+- [供应商把三百万欠款换成了股份：债权作价出资这条路，作价、登记和税各卡在哪](https://tdgroup.hk/articles/debt-to-equity-swap.html)
 - [贷到三千万却倒在还款节奏上：到期一次性还本、分期还本、等额本息这三种还法，差的不只是每月的数字](https://tdgroup.hk/articles/loan-repayment-schedule-and-amortization-choice.html)
 - [手头宽裕了想提前还，银行为什么不乐意：提前还款的补偿金怎么算、什么情况下能谈免，以及还之前该先算清的三笔账](https://tdgroup.hk/articles/early-repayment-prepayment-penalty-bank-loan.html)
 - [没抵押、没担保，凭一份纳税记录贷到三百万：银税互动这类信用贷款是怎么批出来的，银行为什么先看企业交了多少税](https://tdgroup.hk/articles/tax-credit-loan-bank-tax-data.html)
@@ -310,6 +322,7 @@ AI 落地自测十道题，定位先上 AI 的三个岗位
 
 ### 资本运作 / CAPITAL OPERATIONS
 
+- [谈并购的那几个月：知情人登记表上该写谁，哪些人这期间不许动公司股份](https://tdgroup.hk/articles/ma-insider-info-register.html)
 - [预案报上去第九天，问询函问的是一张采购表：把一块业务分出去单独上市，要过哪几关](https://tdgroup.hk/articles/subsidiary-spin-off-listing.html)
 - [持股平台签成有限合伙的那一天，老板顺手把自己的全部家当押了进去](https://tdgroup.hk/articles/lp-platform-gp-liability.html)
 - [一家上市公司来谈收购：它先看的不是你，是你的账、你的证和你的合同](https://tdgroup.hk/articles/sell-to-listed-company.html)

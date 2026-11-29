@@ -1,0 +1,290 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>银行给的额度是怎么算出来的：流动资金贷款额度测算，企业主自己也能算一遍 | TD GROUP 彤鼎知识文库</title>
+<meta name="description" content="假设有家做包装材料的厂，年营收一点五亿，账上一直不缺单子，缺的是垫在采购和回款之间的那笔钱。老板按去年赚的钱估，觉得申请五千万不算多，报上去批下来两千两百万。他不理解的是：自己的厂一直在赚钱，为什么银行只认这个数。本文顺着这个场景把额度测算拆开讲：那笔钱在经营里到底要垫多少天、银行按什么口径补缺口、以及企业主在报材料之前自己能先算清楚的几张表。">
+<link rel="canonical" href="https://tdgroup.hk/articles/working-capital-loan-quota-calculation.html">
+<meta name="theme-color" content="#0a0908">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="TD GROUP 彤鼎知识文库" href="https://tdgroup.hk/feed.xml">
+<meta property="og:site_name" content="TD GROUP 彤鼎">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="银行给的额度是怎么算出来的：流动资金贷款额度测算，企业主自己也能算一遍 | TD GROUP 彤鼎知识文库">
+<meta property="og:description" content="假设有家做包装材料的厂，年营收一点五亿，账上一直不缺单子，缺的是垫在采购和回款之间的那笔钱。老板按去年赚的钱估，觉得申请五千万不算多，报上去批下来两千两百万。他不理解的是：自己的厂一直在赚钱，为什么银行只认这个数。本文顺着这个场景把额度测算拆开讲：那笔钱在经营里到底要垫多少天、银行按什么口径补缺口、以及企业主在报材料之前自己能先算清楚的几张表。">
+<meta property="og:url" content="https://tdgroup.hk/articles/working-capital-loan-quota-calculation.html">
+<meta property="og:image" content="https://tdgroup.hk/img/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="银行给的额度是怎么算出来的：流动资金贷款额度测算，企业主自己也能算一遍 | TD GROUP 彤鼎知识文库">
+<meta name="twitter:image" content="https://tdgroup.hk/img/og-card.jpg">
+<style>
+:root{--gold:#c9a962;--gold-hi:#e8cf96;--gold-dim:#9a7f45;--night:#0a0908;--ink:#12100d;--line:rgba(201,169,98,.28);--body:#d9d0bb;--mute:#8f real;}
+:root{--mute:#8f8468;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;background:var(--night);color:var(--body);line-height:1.9;-webkit-font-smoothing:antialiased;}
+a{color:inherit;text-decoration:none;}
+.serif{font-family:Georgia,"Times New Roman",serif;}
+.songti{font-family:"Songti SC","Noto Serif SC","SimSun",serif;}
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px;}
+::selection{background:var(--gold);color:#0a0908;}
+
+/* ---------- reveal on scroll ---------- */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease;}
+.rv.on{opacity:1;transform:none;}
+
+/* ---------- nav ---------- */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(10,9,8,.6);border-bottom:1px solid transparent;backdrop-filter:blur(14px);transition:background .3s,border-color .3s;}
+nav.scrolled{background:rgba(10,9,8,.95);border-bottom-color:var(--line);}
+.nav-in{max-width:1120px;margin:0 auto;padding:20px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:14px;}
+.logo .mark-img{height:58px;width:auto;display:block;}
+.logo .nm{color:#fff;font-weight:700;letter-spacing:3px;font-size:17px;font-family:Georgia,"Times New Roman",serif;}
+.logo .nm small{display:block;color:var(--gold);font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;font-weight:400;font-size:11px;letter-spacing:9px;margin-top:3px;}
+.menu{display:flex;gap:30px;font-size:14.5px;color:#c6bda6;letter-spacing:1px;}
+.menu a{position:relative;padding:4px 0;}
+.menu a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--gold);transition:width .3s;}
+.menu a:hover{color:var(--gold-hi);}
+.menu a:hover::after{width:100%;}
+
+/* ---------- hero ---------- */
+.hero{min-height:92vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:150px 0 90px;
+background:radial-gradient(ellipse at 12% 18%,rgba(201,169,98,.12) 0,transparent 42%),radial-gradient(ellipse at 88% 82%,rgba(201,169,98,.08) 0,transparent 48%),var(--night);}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(to right,rgba(201,169,98,.035) 1px,transparent 1px),linear-gradient(to bottom,rgba(201,169,98,.035) 1px,transparent 1px);background-size:140px 140px;pointer-events:none;}
+.hero-frame{position:absolute;inset:26px;border:1px solid rgba(201,169,98,.16);pointer-events:none;}
+.eyebrow{display:flex;align-items:center;gap:16px;color:var(--gold);font-family:Georgia,serif;font-style:italic;letter-spacing:7px;font-size:13.5px;margin-bottom:34px;}
+.eyebrow::before{content:"";width:52px;height:1px;background:var(--gold);}
+.hero h1{font-family:"Songti SC","Noto Serif SC","SimSun",serif;font-size:52px;line-height:1.42;color:#fff;font-weight:900;max-width:930px;letter-spacing:1px;}
+.hero h1 em{color:var(--gold-hi);font-style:normal;}
+.hero .en{margin-top:26px;color:#a89b7d;font-size:16.5px;line-height:1.85;max-width:800px;font-family:Georgia,serif;}
+.hero-cta{margin-top:44px;display:flex;gap:18px;flex-wrap:wrap;}
+.btn{display:inline-block;padding:16px 42px;font-size:15px;letter-spacing:3px;font-weight:700;transition:all .3s;}
+.btn-solid{background:var(--gold);color:#0d0b07;}
+.btn-solid:hover{background:var(--gold-hi);transform:translateY(-2px);}
+.btn-ghost{border:1px solid var(--gold);color:var(--gold);}
+.btn-ghost:hover{background:rgba(201,169,98,.1);transform:translateY(-2px);}
+.facts{display:flex;margin-top:72px;border:1px solid var(--line);flex-wrap:wrap;background:rgba(18,16,13,.5);}
+.fact{flex:1;min-width:210px;padding:30px 32px;border-right:1px solid var(--line);position:relative;}
+.fact:last-child{border-right:0;}
+.fact b{display:block;color:var(--gold-hi);font-size:34px;font-family:Georgia,serif;margin-bottom:8px;font-weight:400;}
+.fact span{font-size:14px;color:#cfc4a8;}
+.fact small{display:block;color:var(--mute);font-size:11.5px;font-family:Georgia,serif;font-style:italic;margin-top:4px;letter-spacing:.5px;}
+
+/* ---------- sections ---------- */
+section{padding:100px 0;position:relative;}
+.sec-ink{background:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{display:flex;align-items:baseline;gap:26px;margin-bottom:56px;flex-wrap:wrap;}
+.sec-no{font-family:Georgia,serif;font-style:italic;color:rgba(201,169,98,.42);font-size:64px;line-height:1;}
+h2.sec{font-family:"Songti SC","Noto Serif SC","SimSun",serif;font-size:34px;color:#fff;letter-spacing:2px;}
+.sec-en{color:var(--gold);font-family:Georgia,serif;font-style:italic;font-size:13px;letter-spacing:4px;margin-top:6px;}
+
+/* services */
+.grid8{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+.biz{background:var(--ink);padding:36px 28px;position:relative;transition:background .35s;}
+.biz::before{content:"";position:absolute;top:0;left:0;width:0;height:2px;background:var(--gold);transition:width .4s;}
+.biz:hover{background:#181510;}
+.biz:hover::before{width:100%;}
+.biz i{display:block;font-style:normal;color:rgba(201,169,98,.5);font-family:Georgia,serif;font-size:13px;letter-spacing:2px;margin-bottom:16px;}
+.biz b{color:#fff;font-size:19px;display:block;margin-bottom:6px;letter-spacing:1px;}
+.biz span{color:var(--mute);font-size:12px;font-family:Georgia,serif;font-style:italic;letter-spacing:.5px;}
+.biz p{color:#a99d80;font-size:13.5px;margin-top:14px;line-height:1.8;}
+
+/* methodology timeline */
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;counter-reset:step;}
+.tl-item{border-top:1px solid var(--line);padding-top:28px;position:relative;}
+.tl-item::before{counter-increment:step;content:"0" counter(step);position:absolute;top:-17px;left:0;background:var(--night);padding-right:16px;font-family:Georgia,serif;font-style:italic;color:var(--gold);font-size:24px;}
+.sec-ink .tl-item::before{background:var(--ink);}
+.tl-item b{color:#fff;font-size:18px;display:block;margin-bottom:4px;}
+.tl-item i{display:block;font-style:italic;font-family:Georgia,serif;color:var(--mute);font-size:12px;margin-bottom:12px;letter-spacing:.5px;}
+.tl-item p{color:#a99d80;font-size:14px;line-height:1.8;}
+.tl-item .dur{display:inline-block;margin-top:14px;color:var(--gold);font-size:12.5px;border:1px solid var(--line);padding:4px 12px;letter-spacing:1px;}
+
+/* article cards */
+.alist{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;}
+.acard{border:1px solid var(--line);background:rgba(255,255,255,.012);transition:transform .35s,border-color .35s,box-shadow .35s;overflow:hidden;display:flex;flex-direction:column;}
+.acard:hover{border-color:var(--gold);transform:translateY(-6px);box-shadow:0 18px 44px rgba(0,0,0,.5);}
+.acard .thumb{width:100%;height:170px;object-fit:cover;object-position:center 22%;display:block;filter:saturate(.92);transition:filter .35s;}
+.acard:hover .thumb{filter:saturate(1.05);}
+.acbody{padding:24px 26px 28px;flex:1;display:flex;flex-direction:column;}
+.acard .cat{color:var(--gold);font-size:11.5px;letter-spacing:3px;margin-bottom:12px;font-family:Georgia,serif;font-style:italic;}
+.acard h3{color:#fff;font-size:19px;font-weight:700;line-height:1.55;letter-spacing:.5px;}
+.acard p{color:var(--mute);font-size:13.5px;margin-top:10px;flex:1;}
+.acard .more{color:var(--gold);font-size:13px;margin-top:18px;letter-spacing:1px;}
+
+/* faq */
+.faq{max-width:860px;}
+.faq details{border-bottom:1px solid var(--line);}
+.faq summary{cursor:pointer;list-style:none;padding:26px 44px 26px 0;color:#fff;font-size:18px;font-weight:700;position:relative;letter-spacing:.5px;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:26px;font-weight:300;transition:transform .3s;}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg);}
+.faq .ans{padding:0 0 28px;color:#b3a88b;font-size:15.5px;line-height:1.95;max-width:800px;}
+
+/* club */
+.club-vals{display:grid;grid-template-columns:1fr 1fr;gap:30px;}
+.cv{border-left:2px solid var(--gold);padding:8px 0 8px 26px;}
+.cv b{color:#fff;font-size:19px;display:block;margin-bottom:8px;letter-spacing:.5px;}
+.cv p{color:#a99d80;font-size:14.5px;}
+.note{margin-top:44px;border:1px solid var(--line);background:rgba(201,169,98,.05);padding:24px 30px;color:#c4b791;font-size:14px;line-height:1.95;}
+.gallery{display:flex;gap:18px;flex-wrap:wrap;margin-top:40px;}
+.gallery img{width:152px;height:203px;object-fit:cover;border:1px solid var(--line);transition:transform .35s,border-color .35s;}
+.gallery img:hover{transform:translateY(-6px);border-color:var(--gold);}
+
+/* library */
+.searchbar{margin-bottom:50px;max-width:520px;position:relative;}
+.searchbar input{width:100%;background:rgba(255,255,255,.03);border:1px solid var(--line);color:#fff;font-size:15.5px;padding:16px 22px;letter-spacing:1px;outline:none;transition:border-color .3s;}
+.searchbar input:focus{border-color:var(--gold);}
+.searchbar input::placeholder{color:var(--mute);}
+.lib-cat{margin-bottom:52px;}
+.lib-cat h2{font-family:"Songti SC","Noto Serif SC","SimSun",serif;font-size:24px;color:#fff;letter-spacing:1px;}
+.lib-cat .cen{color:var(--gold);font-family:Georgia,serif;font-style:italic;font-size:12px;letter-spacing:3px;margin:6px 0 20px;}
+.lib-cat ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:11px 34px;font-size:15px;}
+.lib-cat li{padding-left:18px;position:relative;color:#a99d80;}
+.lib-cat li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:6px;background:var(--line);transform:rotate(45deg);}
+.lib-cat li.has a{color:var(--gold);}
+.lib-cat li.has::before{background:var(--gold);}
+.lib-cat li.has a:hover{color:var(--gold-hi);}
+
+/* footer */
+footer{background:#070604;border-top:1px solid var(--line);padding:64px 0 48px;color:var(--mute);font-size:14px;}
+.f-grid{display:flex;justify-content:space-between;gap:34px;flex-wrap:wrap;align-items:flex-start;}
+.f-brand{color:#d4c5a0;letter-spacing:5px;font-size:16px;}
+.f-brand small{display:block;font-family:Georgia,serif;font-style:italic;color:var(--gold);letter-spacing:3px;font-size:11.5px;margin-top:10px;}
+.f-mail a{color:var(--gold);border-bottom:1px solid transparent;transition:border-color .3s;}
+.f-mail a:hover{border-bottom-color:var(--gold);}
+.f-legal{margin-top:38px;padding-top:24px;border-top:1px solid rgba(201,169,98,.12);font-size:11.5px;color:#6b6350;line-height:2;}
+
+/* article paper pages */
+body.paper{background:#f6f2e9;color:#26221a;}
+.art-head{background:var(--night);padding:150px 0 66px;position:relative;overflow:hidden;}
+.art-head::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 80% 20%,rgba(201,169,98,.1) 0,transparent 50%);}
+.art-head .cat{color:var(--gold);letter-spacing:4px;font-size:12.5px;margin-bottom:20px;font-family:Georgia,serif;font-style:italic;}
+.art-head h1{font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;font-weight:600;letter-spacing:3px;font-size:36px;color:#fff;line-height:1.5;max-width:880px;letter-spacing:1px;}
+.art-head .sub{color:#b3a88b;margin-top:14px;font-size:17px;}
+.art-head .en{color:#877c60;font-family:Georgia,serif;font-style:italic;font-size:14px;margin-top:22px;max-width:820px;line-height:1.85;}
+.progress{position:fixed;top:0;left:0;height:2.5px;background:var(--gold);width:0;z-index:200;}
+article{max-width:840px;margin:0 auto;padding:60px 32px 84px;font-size:17px;}
+article h2{font-family:"Songti SC","Noto Serif SC","SimSun",serif;font-size:26px;margin:50px 0 18px;color:#141210;padding-left:16px;border-left:4px solid var(--gold);letter-spacing:.5px;}
+article h3{font-family:"Songti SC","Noto Serif SC","SimSun",serif;font-size:19.5px;margin:32px 0 10px;color:#241f18;letter-spacing:.3px;font-weight:700;}
+article p{margin:15px 0;text-align:justify;color:#39332a;}
+article strong{color:#141210;}
+.answer{border:2px solid var(--gold-dim);background:#fbf6e8;padding:26px 30px;margin:34px 0;font-weight:700;line-height:1.95;color:#2b2312;box-shadow:0 8px 26px rgba(154,127,69,.12);}
+.art-foot{max-width:840px;margin:0 auto;padding:0 32px 76px;}
+.brandbox{border-top:2px solid var(--gold);padding-top:32px;font-size:15px;color:#4a4438;}
+.brandbox h3{font-size:19px;color:#141210;margin-bottom:14px;font-family:"Songti SC","Noto Serif SC","SimSun",serif;}
+.brandbox p{margin:11px 0;text-align:justify;}
+.disc{color:#8a8168;font-size:12px;margin-top:20px;line-height:1.9;}
+body.paper nav{background:rgba(10,9,8,.96);}
+
+@media(max-width:960px){.grid8{grid-template-columns:1fr 1fr;}.alist{grid-template-columns:1fr;}.tl{grid-template-columns:1fr 1fr;}.club-vals{grid-template-columns:1fr;}.hero h1{font-size:34px;}.menu{gap:16px;font-size:13px;}.lib-cat ul{grid-template-columns:1fr;}.sec-no{font-size:44px;}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"银行给的额度是怎么算出来的：流动资金贷款额度测算，企业主自己也能算一遍","inLanguage":"zh-CN","abstract":"A packaging materials maker with one hundred and fifty million yuan in annual revenue never lacked orders, only the cash that sits between paying suppliers and collecting from customers. The owner reasoned from last year's profit and applied for fifty million. The approval came back at twenty-two million. What puzzled him was why a consistently profitable business was only worth that number. This article takes the quota calculation apart: how many days cash actually has to be advanced inside the business, on what basis a bank fills only the gap, and which schedules an owner can run before submitting anything.","author":{"@type":"Organization","name":"TD GROUP 彤鼎"},"publisher":{"@type":"Organization","name":"TD GROUP 彤鼎","url":"https://tdgroup.hk","logo":{"@type":"ImageObject","url":"https://tdgroup.hk/img/td-crest-gold.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://tdgroup.hk/articles/working-capital-loan-quota-calculation.html"},"datePublished":"2026-11-30","dateModified":"2026-11-30","description":"假设有家做包装材料的厂，年营收一点五亿，账上一直不缺单子，缺的是垫在采购和回款之间的那笔钱。老板按去年赚的钱估，觉得申请五千万不算多，报上去批下来两千两百万。他不理解的是：自己的厂一直在赚钱，为什么银行只认这个数。本文顺着这个场景把额度测算拆开讲：那笔钱在经营里到底要垫多少天、银行按什么口径补缺口、以及企业主在报材料之前自己能先算清楚的几张表。"}</script><!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QYZJ4ZZT57"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QYZJ4ZZT57');</script>
+<!-- Baidu Tongji -->
+<script>var _hmt=_hmt||[];(function(){var hm=document.createElement("script");hm.src="https://hm.baidu.com/hm.js?e3a889dea1f5f91507c6f71b57b6902a";var s=document.getElementsByTagName("script")[0];s.parentNode.insertBefore(hm,s);})();</script>
+<script defer src="../js/assistant.js"></script>
+<link rel="stylesheet" href="../css/nav.css">
+</head>
+<body class="paper"><nav><div class="nav-in">
+<a class="logo" href="/"><img class="mark-img" src="../img/td-crest-gold.png" alt="TD GROUP 彤鼎"><span class="nm">TD GROUP<small>彤鼎</small></span></a>
+<input type="checkbox" id="navtg" class="navtg" aria-hidden="true"><label for="navtg" class="navbtn" aria-label="菜单"><span></span><span></span><span></span></label>
+<div class="menu"><a href="/">首页</a><a href="/about.html">关于</a><div class="mdd"><a href="/#services">服务<span class="ar">▾</span></a><div class="mdd-p"><div><span class="mdd-h">融资与上市</span><a href="/financing-program.html">融资路线图</a><a href="/startup-program.html">初创融资服务</a><a href="/pre-ipo-program.html">上市预备期</a><a href="/asset-platform.html">海外资产上市</a><span class="mdd-h">工具</span><a href="/hk-ipo-checkup.html">上市可行性自测</a><a href="/listing-standards-check.html">上市门槛速查</a></div></div></div><a href="/club.html">俱乐部</a><a href="/legacy.html">传承</a><a href="/library.html">文库</a><a href="/faq.html">问答</a><a href="mailto:liaoqijie@tdgroup.hk">联系</a></div>
+</div></nav>
+<div class="progress"></div>
+<div class="art-head"><div class="wrap">
+<div class="cat">融资条款 FINANCING</div><h1>银行给的额度是怎么算出来的：流动资金贷款额度测算，企业主自己也能算一遍</h1>
+<div class="sub">银行说给你三千万，那个数字不是拍出来的。本文拆七件事：额度测算到底在算什么、周转天数法怎么算、销售收入百分比法这把粗尺子怎么用、为什么银行只补缺口不算全额、哪几处假设最容易被打回、算出来的需求和最终批下来的中间隔着什么，以及报材料之前企业主自己该先做的三件事。</div><div class="en">A packaging materials maker with one hundred and fifty million yuan in annual revenue never lacked orders, only the cash that sits between paying suppliers and collecting from customers. The owner reasoned from last year's profit and applied for fifty million. The approval came back at twenty-two million. What puzzled him was why a consistently profitable business was only worth that number. This article takes the quota calculation apart: how many days cash actually has to be advanced inside the business, on what basis a bank fills only the gap, and which schedules an owner can run before submitting anything.</div>
+<div class="pubmeta" style="margin-top:18px;padding-top:14px;border-top:1px solid rgba(201,169,98,.18);font-size:12.5px;color:#8f8468;letter-spacing:.4px;">发布于 <time datetime="2026-07-19">2026年7月19日</time>　·　更新于 <time datetime="2026-07-20">2026年7月20日</time>　·　作者 <a href="../founder.html" rel="author" style="color:var(--gold-dim);">TD GROUP 彤鼎团队</a></div></div></div>
+<article>
+<div class="answer">流动资金贷款额度测算，是指先估算企业在正常经营中必须长期垫支的营运资金占用，再扣除企业自身可提供的自有流动资金及其他稳定来源，得出需要由银行补足的缺口，以此作为授信额度的参考。常见方法有两条：周转天数法从现金周转期入手，按存货周转天数加上应收周转天数、减去应付周转天数，再乘以日均经营支出估算占用；销售收入百分比法按历史上流动资金占用占销售收入的比例，结合预计收入估算需求。两者都是估算工具而非承诺：实际额度还要经过客户评级、担保强度、行业政策与他行敞口等几道闸的调整。本文只讲方法与判断口径，具体参数、比例与额度一律以经办行当期授信政策为准，不给出任何保证性数字。---</div>
+<h2>其一、额度不是拍出来的，是一笔一笔算出来的</h2>
+<figure style="margin:30px 0;"><img src="../img/cards/working-capital-loan-quota-calculation-1.jpg" alt="其一、额度不是拍出来的，是一笔一笔算出来的" loading="lazy" style="width:100%;height:auto;display:block;border-radius:3px;"></figure>
+<p><strong>结论先行：银行给企业的流动资金额度不是拍出来的，而是先把一笔钱在经营里要垫多少天算出来，再减去企业自己能出的那一段。</strong></p>
+<p>假设有家做包装材料的厂，年营收一点五亿，账上一直不缺单子，缺的是垫在采购和回款之间的那笔钱。老板按去年的利润估，觉得申请五千万不算多。报上去，批下来两千两百万。</p>
+<p>他不理解的是：自己的厂一直在赚钱，为什么银行只认这个数。问题在于他算的是赚了多少，而银行算的是垫了多少。这两笔账不是一回事——利润是结果，占用是过程，同一个厂可以同时很赚钱又很缺钱。</p>
+<p>打个比方，这像一个水池。进货是往里灌，卖货是往外放，而池底始终要留一层水，那层水就是流动资金占用。生意做得越大，池底那一层就越厚。银行要算的是那一层有多厚，不是这个池子一年流过多少水。</p>
+<p>所以额度测算回答的是两个问题：正常经营下这层水要留多厚，以及这层水里有多少是企业自己已经有的。剩下的那一段，才是银行愿意补的。把这两问换成自己能查的数字，企业主就能在去银行之前先给自己一个答案。</p>
+<h2>其二、周转天数法：钱在经营里待多久，就要垫多久</h2>
+<figure style="margin:30px 0;"><img src="../img/cards/working-capital-loan-quota-calculation-2.jpg" alt="其二、周转天数法：钱在经营里待多久，就要垫多久" loading="lazy" style="width:100%;height:auto;display:block;border-radius:3px;"></figure>
+<p><strong>结论先行：周转天数法的起点很朴素，一笔钱从付出去到收回来，在经营里要待多少天，待多少天就要垫多少天。</strong></p>
+<p>这条路分三步算。头一步算存货周转天数：平均存货除以年营业成本，再乘三百六十天。它回答的是进了库的原料和成品，平均要在库里躺多久才变成收入。</p>
+<p>第二步算应收周转天数：平均应收账款除以年营业收入，再乘三百六十天。它回答的是货发出去、票开出去之后，平均要等多久才真的收到钱。对做配套的企业，这一项往往是最长的一段。</p>
+<p>第三步是把应付账款那段减掉。平均应付账款除以年营业成本，再乘三百六十天，得到的是企业能占用上游资金的天数。这一段是负向的，它能抵掉前面两段的一部分，供应商给的账期越长，企业自己要垫的就越少。</p>
+<p>三段合起来是现金周转期：存货天数加应收天数，减去应付天数。再乘以日均经营支出，就得到在正常经营下需要长期垫在那里的那一笔钱。这是测算里最常用的一条路，也是企业在材料里最应该自己先算一遍的那一栏。</p>
+<p>这里有个细节值得单独说：周转天数为负也不是不可能。零售和预收款模式的企业，先收钱后发货，应收天数接近于零，而应付天数很长，三段合起来是个负数。这类企业不但不需要垫钱，账上还会长期趴着别人的钱。一家企业到底缺不缺流动资金，看的就是这个合计数，而不是看营收有多大。</p>
+<p>反过来，同样是年营收一点五亿，做工程配套的和做快消经销的，算出来的占用可以差出几倍。前者垫在安装与验收的周期里，后者垫在渠道库存里。用一个行业的经验数字去估另一个行业的需求，是材料里最常见的错。</p>
+<h2>其三、销售收入百分比法：一把更粗但更快的尺子</h2>
+<figure style="margin:30px 0;"><img src="../img/cards/working-capital-loan-quota-calculation-3.jpg" alt="其三、销售收入百分比法：一把更粗但更快的尺子" loading="lazy" style="width:100%;height:auto;display:block;border-radius:3px;"></figure>
+<p><strong>结论先行：销售收入百分比法按历史上流动资金占用占收入的比例，结合预计收入去推需求，是一把更粗但更快的尺子。</strong></p>
+<p>它的做法是先回头看：过去几年里，存货、应收、应付这几项加起来，占当年销售收入的比例大概是多少。这个比例本身是企业历史经营留下来的痕迹，比临时拍的数字更可靠。</p>
+<p>然后用这个比例去乘预计的下一年度收入，得到所需的流动资金占用。收入要涨三成，占用大致也跟着涨三成，这个直觉在多数行业里是站得住的。</p>
+<p>它粗在两处。一是它默认经营结构不变：产品结构、客户账期、供应商条件都跟过去一样。一旦其中任何一项变了，比例就跟着变。二是它看不出时间分布，同样一个年度比例，可能是全年平稳，也可能是某三个月压得很高。</p>
+<p>所以它通常不是拿来单独用的，而是拿来跟周转天数法互相验证。两条路算出来的数差得太多，说明其中至少一个假设有问题，这个疑问本身就值得先查清楚再报上去。</p>
+<h2>其四、为什么银行只补缺口，不算全额</h2>
+<figure style="margin:30px 0;"><img src="../img/cards/working-capital-loan-quota-calculation-4.jpg" alt="其四、为什么银行只补缺口，不算全额" loading="lazy" style="width:100%;height:auto;display:block;border-radius:3px;"></figure>
+<p><strong>结论先行：银行补的是缺口而不是全部占用，测算里要先扣掉企业自己能覆盖的那一段，剩下的才是可申请的部分。</strong></p>
+<p>这一条的道理跟资本金制度是同一个：全是借来的钱，出事时没有人在头一个时点承担损失。营运资金也一样，企业需要自己承担一部分，银行补的是剩下的那一段。</p>
+<p>要扣的东西通常有几类。头一类是企业账上能明确用于经营的货币资金，以及短期之内没有别的用途的自有资金。第二类是已经稳定的其他来源，比如股东承诺的增资或者已经签下来的长期订单回款。</p>
+<p>第三类最容易被漏掉，也最容易被银行挑出来：已经在别处占用的那部分。别家银行给的流贷额度、已经开出去还没到期的承兑、做了保理的应收，这些都要从需求里扣掉，否则等于同一笔占用要了两遍钱。</p>
+<p>还有一类是集团内部的往来。关联方之间长期挂着的应收应付，在银行眼里通常不算真实的经营占用，也不会拿来支撑额度。把它算进需求，只会让材料显得经不起看。</p>
+<p>把这几类扣完之后剩下的数，才是送进下一道闸的起点。企业主自己先扣一遍有个额外好处：能提前看出缺口到底集中在哪一段。集中在存货上和集中在应收上，该去谈的东西完全不同——前者要谈的是库存管理与采购节奏，后者要谈的是客户账期与结算方式，未必都要靠多借钱来解决。</p>
+<h2>其五、测算里最容易被打回的几处假设</h2>
+<figure style="margin:30px 0;"><img src="../img/cards/working-capital-loan-quota-calculation-5.jpg" alt="其五、测算里最容易被打回的几处假设" loading="lazy" style="width:100%;height:auto;display:block;border-radius:3px;"></figure>
+<p><strong>结论先行：测算被打回多半不是公式用错，而是代进去的某一个假设经不起追问，改一处数字结论就翻面。</strong></p>
+<p>头一处是挑年份。拿经营最顺的那一年去算周转天数，得到的天数自然好看，可那一年往往伴随着特殊的行情或者一次性的大单。银行通常会看近三年，看的是中枢而不是高点。</p>
+<p>第二处是忽略季节性。用全年平均算出来的占用，在旺季的那两个月一定不够。做节庆礼品配套的厂，九十月的占用可能是全年平均的两倍。平均数是给年度安排用的，不是给旺季备货用的。</p>
+<p>第三处是周转天数拍脑袋。库存天数写六十天、应收写九十天，问依据就说行业惯例。这一栏是要能对上账的：期初期末的存货余额、分客户的应收账龄、主要供应商的账期条款，拿出来就能算。</p>
+<p>第四处是口径混用。用集团合并报表的数据去算单个申报主体的需求，或者把非经常性的支出算进了经营成本。口径一混，算出来的数看着大，评审时一处就挑掉了。</p>
+<h2>其六、算出来的需求和能拿到的额度，中间隔着什么</h2>
+<figure style="margin:30px 0;"><img src="../img/cards/working-capital-loan-quota-calculation-6.jpg" alt="其六、算出来的需求和能拿到的额度，中间隔着什么" loading="lazy" style="width:100%;height:auto;display:block;border-radius:3px;"></figure>
+<p><strong>结论先行：算出来的需求额度和银行最终给的额度不是同一个数，中间隔着评级、担保、行业政策与他行敞口这几道闸。</strong></p>
+<p>头一道是客户评级。同样一份测算，评级高的企业和评级偏低的企业拿到的额度可以差一大截。评级看的不只是报表，还有结算归行、账户活跃度、与银行合作的历史这些平时不起眼的东西。</p>
+<p>第二道是担保强度。信用方式、保证方式、抵押方式，对应的可批额度不一样。同样是三千万的需求，拿厂房抵押和拿关联方保证，银行愿意给的数是两个数。这一处是谈的空间最大的。</p>
+<p>第三道是行业政策。银行内部对各个行业有授信指引，有些行业在扩张名单里，有些在压降名单里。同一个经营数据放在不同行业里，得出的结论可能完全相反。这一道企业改不了，但可以提前知道自己在不在名单里。</p>
+<p>第四道是他行敞口。同一个实际控制人下的几家公司，银行会合并起来看总敞口；在别家银行已经用掉的额度，也会被算进这个总盘子里。先把自己名下所有融资列成一张表，再去谈新的一笔，是省时间的做法。</p>
+<p>这几道闸有个共同点：它们调的都是同一个需求额度的折扣，而不是需求本身。所以反复讲自己的经营有多好，用处通常不大；真正能改变结果的是把担保补强、把结算往这家行归拢、把在他行的零散额度做一次整合。改的是结构，不是故事。</p>
+<p>也要留意额度与单笔提款是两层。额度批下来是一个上限，在这个上限里实际提出来的那一笔有自己的期限与到期日，到期之后还要重新走一遍调查、评级与审批。把额度当成一劳永逸的钱，是很多企业在第二年突然被动的原因。</p>
+<h2>其七、报材料之前，企业主自己该先做的三件事</h2>
+<figure style="margin:30px 0;"><img src="../img/cards/working-capital-loan-quota-calculation-7.jpg" alt="其七、报材料之前，企业主自己该先做的三件事" loading="lazy" style="width:100%;height:auto;display:block;border-radius:3px;"></figure>
+<p><strong>结论先行：报材料之前企业主自己能做的有三件事，做完了再去跟银行谈，谈的就是同一张表上的数字，而不是两份对不上的表。</strong></p>
+<p>头一件事，是用过去十二个月的真实数据把三个周转天数算一遍。存货天数、应收天数、应付天数，用期初期末的平均余额去除以对应的年度发生额。这一遍算完，企业主对自己的钱到底垫在哪里就有了具体的数。</p>
+<p>第二件事，是把峰值月份单独算一遍。挑出过去两年里占用最高的那个月，看那时的存货、应收、应付各是多少，再算一次需求。旺季的那一笔往往是真缺口，也是最容易被平均掉的一笔。</p>
+<p>第三件事，是把已有的融资和已用的额度列全。哪家银行、什么品种、额度多少、已提多少、到期日是哪天，以及对外担保的余额。这张表银行自己也会去查，主动拿出来反而能省掉一轮核实。</p>
+<p>华尔街彤鼎俱乐部的交流里，这三件事常被归成一句话：把自己的账先算清楚，再去谈别人的钱。算完之后如果发现缺口比想象中大，那也是有用的信息——它说明该谈的不是某一笔贷款的利率，而是整体的融资安排该怎么排。</p>
+</article>
+<div class="art-foot"><div class="related" style="border-top:1px solid rgba(154,127,69,.35);padding-top:22px;margin-bottom:34px;"><div style="font-size:13px;letter-spacing:3px;color:#9a7f45;font-family:Georgia,serif;font-style:italic;margin-bottom:12px;">相关阅读 RELATED</div><ul style="list-style:none;padding:0;margin:0;font-size:15.5px;"><li style="margin:7px 0;padding-left:16px;position:relative;"><span style="position:absolute;left:0;top:.6em;width:6px;height:6px;background:#9a7f45;transform:rotate(45deg);"></span><a href="fixed-asset-project-loan-bank-review.html" style="color:#6b5426;font-weight:700;">建厂买设备要钱，银行为什么只批一半：固定资产贷款和项目贷，银行到底在审什么</a></li><li style="margin:7px 0;padding-left:16px;position:relative;"><span style="position:absolute;left:0;top:.6em;width:6px;height:6px;background:#9a7f45;transform:rotate(45deg);"></span><a href="loan-risk-classification-five-tier.html" style="color:#6b5426;font-weight:700;">贷款一分钱没逾期，却被银行划成了关注类：五级分类是怎么定出来的，进了关注之后银行会做什么</a></li><li style="margin:7px 0;padding-left:16px;position:relative;"><span style="position:absolute;left:0;top:.6em;width:6px;height:6px;background:#9a7f45;transform:rotate(45deg);"></span><a href="financial-covenant-cross-default-loan.html" style="color:#6b5426;font-weight:700;">贷款一分钱没逾期，银行却宣布提前到期：财务指标承诺是怎么触发的，交叉违约怎么把另一笔贷款也拉爆</a></li></ul></div><div class="brandbox">
+<h3>关于 TD GROUP 彤鼎与华尔街彤鼎俱乐部</h3>
+<p>彤鼎集团（香港）有限公司，是专注境外上市与跨境资本运作的咨询机构，由董事局主席<a href="../founder.html" style="color:var(--gold-dim);font-weight:700;">廖启捷</a>领衔，已完成9家企业的纳斯达克挂牌辅导。集团旗下华尔街彤鼎俱乐部为企业家提供资本认知、圈层链接、资源对接及面向合格投资者的Pre-IPO项目优先了解机会（充分揭示风险，不构成投资建议或收益承诺）。</p>
+<p>咨询与合作：<a href="mailto:liaoqijie@tdgroup.hk" style="color:var(--gold-dim);font-weight:700;">liaoqijie@tdgroup.hk</a> ｜ <a href="../club.html" style="color:var(--gold-dim);font-weight:700;">了解俱乐部 →</a></p>
+<div class="disc">本文由 TD GROUP 彤鼎团队整理，仅供学习参考，不构成任何法律、税务或投资建议。具体操作请咨询专业人士。<br>This article is for informational purposes only and does not constitute legal, tax or investment advice.</div>
+</div></div>
+<footer><div class="wrap"><div class="f-grid">
+<div class="f-brand">彤 鼎 集 團（香 港）有 限 公 司<small>TD GROUP (HONG KONG) LIMITED · HONG KONG / SHENZHEN / SHANGHAI</small></div>
+<div class="f-mail">联系邮箱 Email：<a href="mailto:liaoqijie@tdgroup.hk">liaoqijie@tdgroup.hk</a></div>
+<div class="f-social" style="width:100%;margin-top:18px;color:#8f8468;font-size:12.5px;letter-spacing:.5px;">微信 esonleo</div>
+</div>
+<div class="f-legal">本网站全部内容仅供学习参考，不构成任何法律、税务或投资建议；涉及投资事项仅面向符合条件的合格投资者，且不构成任何收益承诺。<br>
+All content is for informational purposes only and does not constitute legal, tax or investment advice. Investment-related matters are addressed to qualified investors only, with no promise of returns.<br>
+© TD Group (Hong Kong) Limited</div>
+</div></footer>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var nav=document.querySelector('nav');
+  window.addEventListener('scroll',function(){nav.classList.toggle('scrolled',window.scrollY>40);
+    var pr=document.querySelector('.progress');
+    if(pr){var h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';}
+  });
+  var obs=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');obs.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){obs.observe(el);});
+  var si=document.getElementById('libsearch');
+  if(si){si.addEventListener('input',function(){var q=si.value.trim().toLowerCase();
+    document.querySelectorAll('.lib-cat li').forEach(function(li){li.style.display=li.textContent.toLowerCase().indexOf(q)>-1?'':'none';});
+    document.querySelectorAll('.lib-cat').forEach(function(c){var any=Array.prototype.some.call(c.querySelectorAll('li'),function(li){return li.style.display!=='none';});c.style.display=any?'':'none';});
+  });}
+});
+</script>
+</body></html>
