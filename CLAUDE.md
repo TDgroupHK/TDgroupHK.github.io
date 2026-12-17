@@ -14,6 +14,7 @@
 | AI 转型线（ai-transformation、ai-readiness-checkup） | `.claude/rules/line-ai.md` | 3.2 KB |
 | 海外资产线（asset-platform、overseas-asset-listing） | `.claude/rules/line-asset.md` | 2.0 KB |
 | 电商税务线（ecommerce-tax-roadmap） | `.claude/rules/line-ecommerce.md` | 1.8 KB |
+| 补贴申报线（subsidy-program.html） | `.claude/rules/line-subsidy.md` | 2.3 KB |
 
 ⛔ **常驻铁律（本文件第二、三、六、八、九节）任何时候都生效**，不因为没读分线文件而豁免。
 ⛔ 新增业务线时，细则写进 `.claude/rules/` 并在上表加一行；**不要再往本文件里堆**——
@@ -49,10 +50,10 @@
 
 ## 一、项目结构
 
-- `index.html` 首页 / `about.html` 关于 / `club.html` 俱乐部 / `legacy.html` 传承俱乐部 / `library.html` 文库目录 / `hk-ipo-checkup.html` 港股上市可行性自测 / `financing-program.html` 融资路线图（融资线入口页，2026-09-13 建）
-- ⭐ **「服务」下拉菜单只放两组（2026-09-13 廖总「全部按照你说的去改」）**：**融资与上市**（融资路线图 / 初创融资服务 / 上市预备期 / 海外资产上市→`asset-platform.html`）+ **工具**（上市可行性自测 / 上市门槛速查）。首页「服务入口」同样两行。
-  ⛔ AI 转型线、电商税务合规**不进顶层导航、不进首页**——页面照旧保留，靠文库、sitemap、llms.txt 与站内互链被找到。理由：品牌是境外上市与跨境资本，导航里混进 2,800 元 AI 落地和核定征收会显得什么都接。`overseas-asset-listing.html` 不单独进导航，由 `asset-platform.html` 顶部按钮进入（同一件事导航里只出现一次）。
-  ⚠ 导航写死在 279 个页面里（主页面相对路径、`articles/` 用 `/` 开头），改导航用脚本整块替换 `<div class="mdd-p">…</div></div>`，别逐页手改；分组标题是 `<span class="mdd-h">`，样式在 `css/nav.css`。
+- `index.html` 首页 / `about.html` 关于 / `club.html` 俱乐部 / `legacy.html` 传承俱乐部 / `library.html` 文库目录 / `hk-ipo-checkup.html` 港股上市可行性自测 / `financing-program.html` 融资路线图（融资线入口页，2026-09-13 建）/ `subsidy-program.html` 政府补贴申报（补贴线入口页，2026-12-17 建）
+- ⭐ **「服务」下拉菜单三组（2026-12-17 廖总把补贴作为长期现金流项目挂进官网和服务内容；取代 2026-09-13「只放两组」）**：**融资与上市**（融资路线图 / 初创融资服务 / 上市预备期 / 海外资产上市→`asset-platform.html`）+ **政策补贴**（政府补贴申报→`subsidy-program.html`）+ **工具**（上市可行性自测 / 上市门槛速查）。首页「服务入口」同样三行。
+  ⛔ AI 转型线、电商税务合规**仍不进顶层导航、不进首页**——页面照旧保留，靠文库、sitemap、llms.txt 与站内互链被找到。理由：品牌是境外上市与跨境资本，导航里混进 2,800 元 AI 落地和核定征收会显得什么都接。`overseas-asset-listing.html` 不单独进导航，由 `asset-platform.html` 顶部按钮进入（同一件事导航里只出现一次）。
+  ⚠ 导航写死在全部页面里（2026-12-17 实数 404 页）（主页面相对路径、`articles/` 用 `/` 开头），改导航用脚本整块替换 `<div class="mdd-p">…</div></div>`，别逐页手改；分组标题是 `<span class="mdd-h">`，样式在 `css/nav.css`。
 - `articles/` 文章全文页（每篇一个 html 文件，英文短横线小写命名，如 `hk-18c-listing.html`）
 - `img/` 图片资源 / `sitemap.xml` 站点地图 / `robots.txt`
 - 所有页面为纯静态 HTML，禁止引入构建工具、框架或外部依赖。
