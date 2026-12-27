@@ -545,3 +545,13 @@
 
 **决策**：2026-12-27 廖总原话「改成 1:3」：subsidy-program.html 的香港 BUD 配对比例统一改为政府承担1、企业承担3
 
+
+## 2026-12-27 10:36 · main
+
+**决策**：2026-12-27 廖总「核实后把市场推广基金也改掉」：核实中小企业市场推广基金已于 2026-07-01 并入 BUD 专项基金，官网 subsidy-program.html 去掉独立「境外市场推广补贴」旧上限，改为并入说明及 BUD「申请易」每宗最高 15 万港币（政府 1 企业 3），FAQ/JSON-LD、规则、llms.txt 同步
+
+提交 1 个：
+- `5db54b5 更正：香港BUD配对比例为政府1企业3`
+
+改动 3 个文件：`.claude/rules/line-subsidy.md`、`.claude/session-log.md`、`subsidy-program.html`
+
