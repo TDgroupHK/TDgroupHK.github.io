@@ -540,3 +540,8 @@
 ## 2026-09-19 11:16 · main
 
 **廖总原话**：<task-notification> <task-id>a224b22a49f86ea41</task-id> <tool-use-id>toolu_01AVmvSBkUHWAkdrjL8VVNaw</tool-use-id> <output-file>C:\Users\liaoq\AppData\Local\Temp\claude\D-------\6f902a6c-f994-42cc-ac8d-13821c4ef0b7\tasks\a224b22a49f86ea41.output</output-file> <status>completed</status> <summary>Agen
+
+## 2026-12-27 10:21 · main
+
+**决策**：2026-12-27 廖总原话「改成 1:3」：subsidy-program.html 的香港 BUD 配对比例统一改为政府承担1、企业承担3
+
